@@ -313,3 +313,4 @@ dialog::backdrop{background:#2f1b3699}
 .word-ribbon-group>.ribbon-separator{color:#c86f5233;font-size:.6em}
 @keyframes ribbon-marquee{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
 @media(prefers-reduced-motion:reduce){.word-ribbon-track{animation:none!important;transform:none!important;will-change:auto}}
+.care-shortcuts{max-width:450px}
