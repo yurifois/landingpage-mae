@@ -76,7 +76,6 @@ privacyDialog.addEventListener('click',event=>{if(event.target===privacyDialog){
 
   const header=document.querySelector('.header');
   const progress=document.querySelector('.reading-progress');
-  const ribbon=document.querySelector('.word-ribbon');
   let scheduled=false;
   function updateScroll(){
     scheduled=false;
@@ -84,7 +83,6 @@ privacyDialog.addEventListener('click',event=>{if(event.target===privacyDialog){
     const distance=Math.max(root.scrollHeight-window.innerHeight,1);
     progress.style.transform=`scaleX(${Math.min(y/distance,1)})`;
     header.classList.toggle('is-scrolled',y>24);
-    if(!reduced&&pointerPreference.matches)ribbon.style.setProperty('--ribbon-x',`${-Math.min(y*.018,45)}px`);
   }
   function scheduleScroll(){if(!scheduled){scheduled=true;requestAnimationFrame(updateScroll);}}
   window.addEventListener('scroll',scheduleScroll,{passive:true});
@@ -139,6 +137,6 @@ privacyDialog.addEventListener('click',event=>{if(event.target===privacyDialog){
   heroVisual.addEventListener('pointerleave',resetPhoto);
   motionPreference.addEventListener('change',event=>{
     reduced=event.matches;
-    if(reduced){observer?.disconnect();targets.forEach(target=>target.classList.add('is-visible'));resetPhoto();ribbon.style.removeProperty('--ribbon-x');}
+    if(reduced){observer?.disconnect();targets.forEach(target=>target.classList.add('is-visible'));resetPhoto();}
   });
 })();
