@@ -1,4 +1,4 @@
-/* Sônia Fois — palette and motion inspired by the supplied Mileny Matos reference. */
+/* Sonia Fois — palette and motion inspired by the supplied Mileny Matos reference. */
 :root{
   --violet:#2f1b36;--plum:#3c203f;--plum-light:#4a2a4e;
   --ivory:#f4eee5;--ivory-light:#faf6f0;--lavender:#b8a7bc;
@@ -253,3 +253,54 @@ dialog::backdrop{background:#2f1b3699}
 @media(max-width:360px){.hero-detail{display:none}}
 @media(max-width:650px){.hero::before{width:calc(100% + 40px);left:-20px}}
 @media(prefers-reduced-motion:reduce){.faq details::details-content{transition:none!important}}
+
+/* Dedicated editorial sections: anxiety and depression. */
+.care-shortcuts{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.care-shortcuts a{display:inline-flex;align-items:center;min-height:40px;padding:7px 18px;border:1px solid #b8a7bc80;border-radius:100px;font-size:14px;color:var(--plum);background:#eee7ef66;transition:background .3s,border-color .3s,transform .3s var(--ease)}
+.care-shortcuts a:hover,.care-shortcuts a:focus-visible{background:var(--lavender-light);border-color:var(--copper);transform:translateY(-2px)}
+.hero-copy .care-shortcuts+.button{margin-top:19px}
+.topic-care{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:100px;align-items:center;padding-block:30px 115px}
+.topic-copy h2{font-size:clamp(43px,4vw,59px)}
+.topic-copy>p:not(.eyebrow){font-size:16px;line-height:1.8}
+.topic-copy .button{margin-top:25px}
+.topic-points{list-style:none;padding:0;margin:24px 0 0;color:var(--body);font-size:15px}
+.topic-points li{position:relative;padding:8px 0 8px 23px;border-bottom:1px solid #b8a7bc33}
+.topic-points li::before{content:"";position:absolute;left:2px;top:18px;width:7px;height:7px;border:1px solid var(--copper);border-radius:50%}
+.topic-copy>.topic-context{font-size:13px;line-height:1.7;margin-top:21px;color:var(--body)}
+.topic-scene{position:relative;isolation:isolate;min-height:465px;padding:37px 24px 49px;perspective:1100px}
+.topic-orbit{position:absolute;inset:0 -10px 0 -10px;border:1px solid #c86f5266;border-radius:50%;rotate:-12deg;z-index:-1}
+.scene-sheet{border-radius:30px 95px 30px 30px}
+.sheet-back{position:absolute;inset:46px 17px 41px 26px;background:#b8a7bc44;border:1px solid #b8a7bc70;transform:rotate(7deg);box-shadow:0 15px 45px #2f1b360d}
+.sheet-front{position:relative;min-height:365px;padding:38px 28px 27px;background:linear-gradient(135deg,#fffaf5,#f4eee5);border:1px solid #fffaf5;box-shadow:0 25px 60px #2f1b3616;overflow:hidden;transition:transform .7s var(--ease),box-shadow .7s var(--ease)}
+.scene-kicker{font-size:10px;letter-spacing:.15em;color:var(--copper-ink)}
+.sheet-front>p{margin-top:28px;color:var(--violet);font:500 49px/1.05 var(--display);letter-spacing:-.035em}
+.sheet-front>p em{font-weight:500;color:var(--copper-ink)}
+.thought-lines{width:calc(100% + 60px);height:130px;margin:14px -30px -5px;stroke:var(--copper);stroke-width:1;opacity:.7}
+.thought-lines path+path{stroke:var(--lavender)}
+.scene-caption{font-size:9px;letter-spacing:.14em;color:var(--body)}
+.topic-float{position:absolute;bottom:0;right:-8px;display:flex;align-items:center;gap:14px;padding:19px 23px;background:#fffaf5ed;border:1px solid #fffaf5;border-radius:21px;box-shadow:0 18px 40px #2f1b3618;backdrop-filter:blur(16px);transform:rotate(-3deg)}
+.topic-float svg{color:var(--copper-ink);width:28px;height:28px}
+.topic-float>span{font-size:13px;line-height:1.5;color:var(--plum)}
+.depression-band{background:linear-gradient(125deg,#eee7efb3,#f4eee5b3);border-radius:55px 55px 0 0;overflow:hidden}
+.depression-care{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);padding-block:105px;gap:100px}
+.depression-scene .sheet-back{background:#c86f5226;border-color:#c86f5255;transform:rotate(-7deg)}
+.depression-scene .sheet-front{background:linear-gradient(140deg,var(--violet),var(--plum-light));border-color:#b8a7bc55;border-radius:95px 30px 30px 30px;padding-top:46px}
+.depression-scene .sheet-front>p{color:var(--ivory-light);font-size:49px}
+.depression-scene .sheet-front>p em{color:#e1ae98}
+.depression-scene .scene-kicker,.depression-scene .scene-caption{color:#e1ae98}
+.care-arches{position:relative;height:150px;width:180px;margin:22px auto 15px}
+.care-arches span{position:absolute;inset:0;border:1px solid #c86f5280;border-bottom:0;border-radius:100px 100px 0 0}
+.care-arches span:nth-child(2){inset:15px 18px 0;border-color:#b8a7bc99}
+.care-arches span:nth-child(3){inset:30px 36px 0;border-color:#f4eee566}
+.depression-scene .topic-float{right:-5px;bottom:-3px;transform:rotate(3deg)}
+@media(hover:hover) and (pointer:fine){.topic-scene:hover .sheet-front{transform:translateY(-7px) rotate(-1deg);box-shadow:0 30px 70px #2f1b3621}.depression-scene:hover .sheet-front{transform:translateY(-7px) rotate(1deg)}}
+@media(max-width:1100px){.topic-care,.depression-care{gap:55px}.topic-scene{padding-inline:15px}.sheet-front{padding-inline:24px}.sheet-front>p,.depression-scene .sheet-front>p{font-size:43px}}
+@media(max-width:850px){.topic-care,.depression-care{gap:35px}.topic-copy h2{font-size:45px}.topic-scene{min-height:420px;padding:25px 12px 45px}.sheet-front{min-height:340px;padding:28px 20px}.sheet-front>p,.depression-scene .sheet-front>p{font-size:38px}.scene-kicker{font-size:9px}.topic-float{right:-2px;padding:16px;gap:10px}.topic-float>span{font-size:12px}.scene-caption{font-size:8px}.topic-orbit{inset:0 0 0}.care-arches{width:150px}}
+@media(max-width:650px){
+ .care-shortcuts{margin-top:22px;gap:9px}.care-shortcuts a{min-height:42px;padding:8px 17px;font-size:14px}.hero-copy .care-shortcuts+.button{margin-top:18px}
+ .topic-care{grid-template-columns:minmax(0,1fr);gap:37px;padding-block:0 75px}.topic-copy h2{font-size:43px}.topic-copy>p:not(.eyebrow){font-size:16px}.topic-points{font-size:15px}.topic-copy .button{font-size:14px;padding-inline:23px}.topic-copy>.topic-context{font-size:13px}
+ .topic-scene{max-width:360px;width:100%;min-height:435px;margin-inline:auto;padding:26px 18px 45px}.topic-orbit{inset:0 0 0;rotate:-8deg}.sheet-front{padding:32px 24px 27px;min-height:355px;border-top-right-radius:78px}.sheet-front>p,.depression-scene .sheet-front>p{font-size:44px}.scene-kicker{font-size:10px}.scene-caption{font-size:9px}.topic-float{right:1px;padding:17px 19px}.topic-float>span{font-size:13px}.topic-float svg{width:25px;height:25px}
+ .depression-band{border-radius:35px 35px 0 0}.depression-care{padding-block:65px 74px;gap:43px}.depression-care .topic-copy{grid-row:1}.depression-scene{grid-row:2}.depression-scene .sheet-front{border-top-left-radius:78px}.care-arches{height:140px;width:170px}
+}
+@media(max-width:360px){.topic-copy h2{font-size:38px}.topic-scene{padding-inline:12px;min-height:408px}.sheet-front{padding-inline:20px;min-height:330px}.sheet-front>p,.depression-scene .sheet-front>p{font-size:39px}.scene-kicker{font-size:8px}.scene-caption{font-size:8px}.topic-float{padding:15px;gap:10px}.topic-float>span{font-size:12px}.topic-copy .button{font-size:13px;padding-inline:17px}}
+@media(max-width:1100px){.topic-orbit{rotate:0deg}}

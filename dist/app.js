@@ -5,7 +5,7 @@ function closeMenu(){menuButton.setAttribute('aria-expanded','false');menuButton
 menuButton.addEventListener('click',()=>{const open=menuButton.getAttribute('aria-expanded')!=='true';menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');menu.classList.toggle('open',open);});
 menu.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
 document.addEventListener('keydown',event=>{if(event.key==='Escape'){closeMenu();}});
-document.querySelectorAll('[data-whatsapp]').forEach(link=>{const message=link.dataset.message||'Olá, Sônia. Conheci seu site e gostaria de saber mais sobre o atendimento psicológico online.';link.href='https://wa.me/5561999822430?text='+encodeURIComponent(message);});
+document.querySelectorAll('[data-whatsapp]').forEach(link=>{const message=link.dataset.message||'Olá, Sonia. Conheci seu site e gostaria de saber mais sobre o atendimento psicológico online.';link.href='https://wa.me/5561999822430?text='+encodeURIComponent(message);});
 document.querySelector('#year').textContent=new Date().getFullYear();
 const privacyDialog=document.querySelector('#privacy-dialog');
 document.querySelector('[data-open-privacy]').addEventListener('click',()=>privacyDialog.showModal());
@@ -52,7 +52,7 @@ privacyDialog.addEventListener('click',event=>{if(event.target===privacyDialog){
     svg.append(ellipse);orbit.append(svg);
   });
 
-  const targets=[...document.querySelectorAll('.hero-copy,.hero-visual,.recognition-copy,.recognition-visual,.section-heading,.steps article,.support-card,.approach-layout>div,.about-visual,.about-copy,.online-copy,.online-details>div,.faq details,.contact-visual,.contact-copy,.footer-top')];
+  const targets=[...document.querySelectorAll('.hero-copy,.hero-visual,.recognition-copy,.recognition-visual,.section-heading,.steps article,.support-card,.approach-layout>div,.about-visual,.about-copy,.online-copy,.online-details>div,.faq details,.contact-visual,.contact-copy,.footer-top,.topic-copy,.topic-scene')];
   targets.forEach(target=>target.dataset.reveal=target.matches('.hero-visual,.recognition-visual,.about-visual,.contact-visual')?'portrait':'up');
   document.querySelectorAll('.steps,.support-grid,.online-details,.faq-list').forEach(group=>{
     [...group.children].forEach((child,index)=>child.style.setProperty('--reveal-delay',`${Math.min(index,3)*.075}s`));

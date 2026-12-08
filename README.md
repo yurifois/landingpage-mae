@@ -1,4 +1,4 @@
-# Sônia Fois — Psicologia e Gestalt-terapia
+# Sonia Fois — Psicologia e Gestalt-terapia
 
 Site institucional em português, com quatro fotografias fornecidas pela equipe, contato pelo WhatsApp e atendimento online para adultos e casais.
 
@@ -16,7 +16,7 @@ Entradas por rolagem, títulos revelados por palavras, desenho das molduras, sup
 
 Baseado nos documentos fornecidos pela equipe. Nenhum depoimento, tempo de experiência, endereço, título acadêmico ou resultado foi inventado. Telefone: (61) 99982-2430. Os botões abrem o WhatsApp com uma mensagem editável; não enviam mensagens automaticamente.
 
-Confirmar o CRP para completar a identificação profissional. A meta `noindex,nofollow` permanece enquanto esse dado está pendente. Nome informado: Sônia Maria da Silva Melo Fois.
+Confirmar o CRP para completar a identificação profissional. A meta `noindex,nofollow` permanece enquanto esse dado está pendente. Nome informado: Sonia Maria da Silva Melo Fois.
 
 ## Verificação
 
@@ -31,3 +31,9 @@ Layouts conferidos em 320, 390, 768, 1024 e 1440 px. Verificados carregamento da
 - `dist/assets/`: fotografias otimizadas em WebP e favicon.
 
 Sem formulários, cookies de análise ou bibliotecas de animação. Fontes carregadas pelo Google Fonts.
+
+## Atualização de conteúdo
+
+Nome profissional: Sonia Fois, sem acento. Apresentação confirmada pela equipe: psicóloga e especialista em Gestalt-terapia. Seções específicas sobre ansiedade e depressão, com links na abertura e contato por tema.
+
+Referências para as informações gerais de saúde: OMS, [transtornos de ansiedade](https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders) e [depressão](https://www.who.int/news-room/fact-sheets/detail/depression). O texto é informativo, sem diagnóstico ou promessa de resultados.
